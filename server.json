@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.parta/block-builder",
+  "title": "Parta Block Builder",
+  "description": "Compose custom Parta content blocks: grids, flex layouts and repeatables, saved to courses.",
+  "version": "1.0.0",
+  "websiteUrl": "https://parta.io",
+  "repository": {
+    "url": "https://github.com/Paarta-io/parta-mcp-block-builder",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.parta.io/block-builder/v1"
+    }
+  ]
+}

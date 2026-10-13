@@ -1,0 +1,26 @@
+{
+  "name": "parta-io-block-builder",
+  "description": "Official parta.io plugins for Claude Code — connect Claude to the parta.io platform for composing custom course content blocks.",
+  "owner": {
+    "name": "Parta.IO",
+    "email": "support@parta.io"
+  },
+  "plugins": [
+    {
+      "name": "mcp-block-builder",
+      "source": "./",
+      "description": "Compose custom Parta content blocks from Claude Code through Parta's hosted Block Builder MCP server. Built for instructional designers.",
+      "category": "education",
+      "tags": [
+        "parta",
+        "block-builder",
+        "custom-blocks",
+        "content-blocks",
+        "layout",
+        "grid",
+        "templates",
+        "preview"
+      ]
+    }
+  ]
+}
