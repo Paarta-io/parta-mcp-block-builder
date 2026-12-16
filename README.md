@@ -135,6 +135,7 @@ Namespace: `io.parta/block-builder` (verified via the `parta.io` domain). Publis
 ├── .github/workflows/publish-mcp.yml  # manual workflow that publishes to the MCP registry
 ├── PUBLISHING.md                      # how to configure and run publishing
 ├── .claude-plugin/
+│   ├── icon.png                       # icon for the plugin directory and the MCP registry (1024×1024)
 │   ├── plugin.json                    # Claude Code plugin manifest (declares the remote server)
 │   └── marketplace.json               # Claude Code marketplace catalog (enables /plugin marketplace add)
 └── README.md
