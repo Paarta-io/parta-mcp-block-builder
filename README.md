@@ -31,17 +31,14 @@ Once connected, your assistant can use the Parta Block Builder tools to:
 - Iterate on a block as a draft, then save it as a new block in a section, in place of an existing block, or as a reusable template
 - Preview a block before it goes into a course — inline in the chat in clients that support MCP Apps, or through a shareable preview link
 
-The server works alongside [Parta Instructional Design](https://github.com/Paarta-io/parta-mcp-inst-design), which builds courses from ready-made templates.
-
 ## Connect
 
 Pick your client. Everything reduces to one URL: `https://mcp.parta.io/block-builder/v1`. On first use the client opens an OAuth sign-in — complete it with your Parta account to authorize access.
 
 ### Claude (web, desktop, and mobile apps)
 
-1. Open the **Connectors** settings — [claude.ai/customize/connectors](https://claude.ai/customize/connectors) — and add a **custom connector**.
-2. Name it `Parta Block Builder` and paste the URL `https://mcp.parta.io/block-builder/v1`.
-3. Click **Connect** and sign in with your Parta account.
+1. Open the **Connectors** settings — [claude.ai/customize/connectors](https://claude.ai/customize/connectors) — and add **Parta Block Builder** by its URL: `https://mcp.parta.io/block-builder/v1`.
+2. Click **Connect** and sign in with your Parta account.
 
 On Team and Enterprise plans, an organization owner may need to add the connector for the organization first.
 
