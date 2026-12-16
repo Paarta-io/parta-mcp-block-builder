@@ -4,7 +4,16 @@
   "title": "Parta Block Builder",
   "description": "Compose custom Parta content blocks: grids, flex layouts and repeatables, saved to courses.",
   "version": "1.0.0",
-  "websiteUrl": "https://parta.io",
+  "websiteUrl": "https://parta.io/mcp/",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/Paarta-io/parta-mcp-block-builder/main/.claude-plugin/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "1024x1024"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/Paarta-io/parta-mcp-block-builder",
     "source": "github"

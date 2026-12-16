@@ -1,13 +1,14 @@
 {
   "name": "mcp-block-builder",
-  "description": "Compose custom Parta content blocks from Claude Code: describe a layout of grids, flex containers, repeatables and panel elements, preview it, and save it into a course section or as a reusable template — powered by Parta's hosted Block Builder MCP server.",
+  "description": "Compose custom Parta content blocks from Claude Code: describe a layout of grids, flex containers, repeatables and panel elements, read the structure of existing blocks, preview the result, and save it into a course section, in place of an existing block, or as a reusable template — powered by Parta's hosted Block Builder MCP server.",
   "version": "1.0.0",
   "author": {
     "name": "Parta.IO",
     "email": "support@parta.io"
   },
-  "homepage": "https://parta.io",
-  "repository": "https://github.com/paarta-io/parta-mcp-block-builder",
+  "homepage": "https://parta.io/mcp/",
+  "repository": "https://github.com/Paarta-io/parta-mcp-block-builder",
+  "privacyPolicyUrl": "https://parta.s3.us-east-1.amazonaws.com/Parta.io+Privacy+Policy.pdf",
   "keywords": [
     "parta",
     "mcp",
